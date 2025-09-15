@@ -47,3 +47,6 @@ class ThuVienController extends Controller
 
 </div>
 ```
+# Review
+
+![alt](https://github.com/nos2204/myWebApp/blob/main/img/Son_MVC.png)
