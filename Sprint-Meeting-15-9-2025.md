@@ -27,3 +27,7 @@ class Book extends Model
 }
 ```
 
+# Megaration
+Migration (di chuyển, chuyển đổi) là quá trình chuyển dữ liệu, hệ thống, hoặc nền tảng từ nơi này sang nơi khác — thường với mục tiêu nâng cấp, tối ưu, hoặc thay đổi công nghệ.
+
+
