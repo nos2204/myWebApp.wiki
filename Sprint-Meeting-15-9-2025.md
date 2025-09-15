@@ -72,7 +72,30 @@ return new class extends Migration
 ```
 
 # User story 9: ORM
+
+## Miêu tả
+
 ORM là một kỹ thuật lập trình cho phép bạn làm việc với cơ sở dữ liệu quan hệ (như MySQL, PostgreSQL, SQL Server…) bằng cách sử dụng các đối tượng trong ngôn ngữ lập trình thay vì phải viết các câu lệnh SQL thủ công.
+
+## Thực hiện
+
+* Bước 1: key generate
+```
+php artisam key:generate
+```
+
+* Bước 2: migrate
+```
+php artisan migrate
+
+```
+* Bước 3: db:seed
+
+Dữ liệu trong databaseseeder
+
+```
+php artisan db:seed
+```
 
 
 
