@@ -1,0 +1,13 @@
+# User story 7
+## Database mode
+ Database model (mô hình cơ sở dữ liệu) là cách tổ chức, cấu trúc và định nghĩa các mối quan hệ giữa các phần tử dữ liệu trong một hệ quản trị cơ sở dữ liệu. Nói cách khác, nó là kiến trúc logic mô tả cách dữ liệu được lưu trữ, truy xuất và quản lý trong cơ sở dữ liệu.
+
+**Các thành phần chính trong database model:**
+
+Bảng (Table) – lưu trữ dữ liệu theo hàng và cột (trong mô hình quan hệ).
+
+Thuộc tính (Attribute) – các cột trong bảng, đại diện cho thông tin chi tiết.
+
+Thực thể (Entity) – một đối tượng cụ thể trong hệ thống (ví dụ: sinh viên, sản phẩm...).
+
+Quan hệ (Relationship) – mô tả mối liên kết giữa các thực thể.
