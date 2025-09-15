@@ -8,6 +8,6 @@ Bảng (Table) – lưu trữ dữ liệu theo hàng và cột (trong mô hình 
 
 Thuộc tính (Attribute) – các cột trong bảng, đại diện cho thông tin chi tiết.
 
-Thực thể (Entity) – một đối tượng cụ thể trong hệ thống (ví dụ: sinh viên, sản phẩm...).
+Thực thể (Entity) – một đối tượng cụ thể trong code (ví dụ: sinh viên, sản phẩm...).
 
 Quan hệ (Relationship) – mô tả mối liên kết giữa các thực thể.
