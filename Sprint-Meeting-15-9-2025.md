@@ -11,3 +11,18 @@ Thuộc tính (Attribute) – các cột trong bảng, đại diện cho thông 
 Thực thể (Entity) – một đối tượng cụ thể trong code (ví dụ: sinh viên, sản phẩm...).
 
 Quan hệ (Relationship) – mô tả mối liên kết giữa các thực thể.
+
+## Code
+
+```
+use Illuminate\Database\Eloquent\Model;
+
+class Book extends Model
+{
+    public $fillable =[
+        'bookID',
+        'bookName',
+        'NXB',
+    ];
+}
+```
