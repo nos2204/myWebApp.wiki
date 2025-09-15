@@ -107,6 +107,11 @@ Dữ liệu trong databaseseeder
 
 ```
 php artisan db:seed
+
+@nglthu ➜ /workspaces/myWebApp/QuanLyThuVien (main) $ php artisan db:seed
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
+
+   INFO  Seeding database.  
 ```
 
 
