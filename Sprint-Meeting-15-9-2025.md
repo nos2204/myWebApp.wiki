@@ -26,3 +26,4 @@ class Book extends Model
     ];
 }
 ```
+
