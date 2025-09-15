@@ -93,6 +93,13 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
 ```
 php artisan migrate
 
+@nglthu ➜ /workspaces/myWebApp/QuanLyThuVien (main) $ php artisan migrate
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
+
+   INFO  Running migrations.  
+
+  2025_09_15_011318_create_books_table ................................................................................................. 6.74ms DONE
+
 ```
 * Bước 3: db:seed
 
