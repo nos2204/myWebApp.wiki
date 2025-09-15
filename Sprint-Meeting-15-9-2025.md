@@ -114,5 +114,38 @@ Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:900
    INFO  Seeding database.  
 ```
 
+# Review
 
+## Read Controller
+```
+public function book(){
+        //Read in CRUD
+        $books = Book::All();
+
+        return view('books', compact('books'));
+    }
+
+
+```
+## View 
+```
+<div>
+
+    {{ $books }}
+    <p>===========================================</p>
+
+    @foreach($books as $book)
+        <div class="row">
+            {{$book->bookID}}
+        </div>
+        <div class="row">
+            {{$book->bookName}}
+        </div>
+        <div class="row">
+            {{$book->NXB}}
+        </div>
+    @endforeach
+</div>
+```
+# Screenshot
 
