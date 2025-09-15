@@ -147,6 +147,10 @@ public function book(){
     @endforeach
 </div>
 ```
+## Route
+```
+Route::get('/book', 'App\Http\Controllers\ThuVienController@book');
+```
 # Screenshot
 
 ![alt](https://github.com/nos2204/myWebApp/blob/main/img/Son_ORM.png)
