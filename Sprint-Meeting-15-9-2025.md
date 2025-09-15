@@ -82,6 +82,11 @@ ORM là một kỹ thuật lập trình cho phép bạn làm việc với cơ s�
 * Bước 1: key generate
 ```
 php artisam key:generate
+
+@nglthu ➜ /workspaces/myWebApp/QuanLyThuVien (main) $ php artisan key:generate
+Xdebug: [Step Debug] Could not connect to debugging client. Tried: localhost:9003 (through xdebug.client_host/xdebug.client_port).
+
+   INFO  Application key set successfully.  
 ```
 
 * Bước 2: migrate
