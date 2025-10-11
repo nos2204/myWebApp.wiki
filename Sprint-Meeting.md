@@ -1,0 +1,22 @@
+# User Story 2: Controllers
+## Controllers
+Định nghĩa & vai trò
+
+Controller (Bộ điều khiển): Lớp trung gian giữa HTTP Request và Response. Nó:
+
+Nhận dữ liệu từ Router (URL, tham số, form…).
+
+Gọi Model/Service để xử lý (truy vấn DB, nghiệp vụ, xác thực).
+
+Trả về Response: View (HTML), JSON, Redirect, File…
+
+Nguyên tắc: Controller “mảnh mai” (mỏng), không viết HTML, không nhồi quá nhiều nghiệp vụ (đưa qua Service/Form Request).
+### Code
+```php
+class UserController extends Controller {
+    public function getUser($id) {
+        $user = User::find($id);
+        return view('user.profile', ['user' => $user]);
+    }
+}
+
